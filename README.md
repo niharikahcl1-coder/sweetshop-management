@@ -1,8 +1,23 @@
 # Sweet Shop Management System
 
-Backend developed using NestJS, Prisma and PostgreSQL.
+## Tech Stack
+- NestJS
+- PostgreSQL
+- Prisma ORM
+- TypeScript
 
-Team Members:
-- Backend Developer
-- Frontend Developer
-- Database Developer
+## Features
+- Authentication
+- Product Management
+- Inventory Management
+- Vendor Management
+- Shop Management
+
+## Team Members
+- Backend Developer: Niharika 
+- Frontend Developer: Arpita
+- Database Developer: Kangkana
+
+## Current Status
+- Backend Setup Completed
+- Authentication Module In Progress
